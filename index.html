@@ -177,6 +177,14 @@
     white-space: nowrap;
     display: inline-block;
   }
+  .meta .tag.new, .new-inline {
+    background: var(--wash);
+    color: var(--ink);
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 1px 9px;
+  }
+  .new-inline { margin-left: 6px; white-space: nowrap; }
   .why { max-width: 62ch; font-size: 17px; }
   .why mark { background: var(--wash); color: inherit; padding: 0 2px; }
 
@@ -282,11 +290,12 @@
   <div class="wrap">
     <div class="eyebrow">
       <span>A self-directed syllabus</span>
-      <span>Compiled July 2026 · 28 readings</span>
+      <span>Updated December 2026 · 39 readings</span>
     </div>
     <h1>The <span class="agentic">Agentic</span> HCI Reader</h1>
     <p class="deck">Research and practice on designing AI-native software — human-agent interaction, generative UI, and the trust problem — sequenced for a working product designer, not a doctoral seminar.</p>
     <p class="fieldnote"><strong>Before you start:</strong> in academic HCI, the “fourth wave” usually means <em>Entanglement HCI</em> — post-humanist theory about humans and technology as co-constituted. The applicable design work lives under different names: human-agent interaction, GenUI, agentic UX. This reader covers both threads; the sequence starts with the practical one.</p>
+    <p class="fieldnote"><strong>What changed since July:</strong> the open question moved from <em>how do we ask for approval?</em> to <em>what happens when approval stops working?</em> Four papers entered the sequence (№ 06, 08, 09, 10), the four they replaced moved to the shelf, and seven more joined it. Additions are marked <span class="new-inline" style="margin-left:0">New</span>.</p>
   </div>
 </header>
 
@@ -347,14 +356,14 @@
   <section class="week" id="week-2">
     <div class="wrap">
       <div class="week-head"><span class="week-no">Week 02</span><h2>The research core</h2></div>
-      <p class="week-intro">The three 2025–26 studies doing the heaviest lifting right now: agents in business contexts, interfaces generated at runtime, and what breaks when there’s more than one agent.</p>
+      <p class="week-intro">Three studies doing the heaviest lifting right now: agents in business contexts, interfaces generated at runtime, and what people think they’ve agreed to when they hand an agent authority.</p>
       <ol class="readings" style="--seq-start: 3;">
 
         <li class="entry">
           <span class="seq" aria-hidden="true"></span>
           <div class="entry-body">
             <h3><a href="https://arxiv.org/abs/2606.18716" target="_blank" rel="noopener">Human-AI Agent Interaction in a Business Context</a></h3>
-            <p class="meta">arXiv, June 2026 <span class="tag">Human-agent research</span></p>
+            <p class="meta">Paimann, Valarini &amp; Juhl · SAP · arXiv, June 2026 <span class="tag">Human-agent research</span></p>
             <p class="why">Mixed-methods study — meta-analysis, participatory workshop, survey, interviews, conjoint experiment — building an <mark>empirically validated UX framework for business-critical agents</mark>. Pointedly notes that prior guidelines were validated on consumer products, not enterprise workflows.</p>
             <p class="marginalia">closest fit to AP/AR &amp; fintech ops</p>
           </div>
@@ -374,9 +383,10 @@
         <li class="entry">
           <span class="seq" aria-hidden="true"></span>
           <div class="entry-body">
-            <h3><a href="https://dl.acm.org/doi/10.1145/3715336.3735823" target="_blank" rel="noopener">Designing with Multi-Agent Generative AI: Insights from Industry Early Adopters</a></h3>
-            <p class="meta">DIS 2025 · Microsoft <span class="tag">Multi-agent</span></p>
-            <p class="why">Key finding: the hard design problem isn’t individual agent performance but the <mark>coordination and comprehensibility of the collective system</mark>. Proposes a multi-agent UX toolkit — role-specific guidelines, transparency modules, visual debugging, autonomy-vs-control mechanisms.</p>
+            <h3><a href="https://arxiv.org/abs/2612.42034" target="_blank" rel="noopener">From Permission Grants to Agent Delegation: How Users Understand and Manage AI Agent Authorization</a></h3>
+            <p class="meta">Zhang et al. · CHI 2027 (accepted) · arXiv, Dec 2026 <span class="tag">Trust &amp; control</span> <span class="tag new">New</span></p>
+            <p class="why">A review of 18 commercial web agents, plus interviews and co-design with 14 people. Products bundle permissions and leave revocation murky; people, meanwhile, treat <mark>granting a capability and approving its use as two different decisions</mark>. The argument: authorization is ongoing delegation, with boundaries you can revise.</p>
+            <p class="marginalia">read with № 03 — the Autonomy Dial, tested against real products</p>
           </div>
           <label class="readbox"><input type="checkbox" data-seq aria-label="Mark reading 6 as read"><span class="rb-label">Read</span></label>
         </li>
@@ -389,7 +399,7 @@
   <section class="week" id="week-3">
     <div class="wrap">
       <div class="week-head"><span class="week-no">Week 03</span><h2>Depth &amp; counterweight</h2></div>
-      <p class="week-intro">Principles, skepticism, and governance. Two of these argue the interface itself is an oversight mechanism; one argues GenUI has debts nobody is pricing in.</p>
+      <p class="week-intro">Principles, a reality check on GenUI, and the oversight problem. The last two belong together: one argues that agents wear down the people supervising them, the other measures what goes missing when approval is automated.</p>
       <ol class="readings" style="--seq-start: 6;">
 
         <li class="entry">
@@ -405,9 +415,9 @@
         <li class="entry">
           <span class="seq" aria-hidden="true"></span>
           <div class="entry-body">
-            <h3><a href="https://arxiv.org/pdf/2604.16354" target="_blank" rel="noopener">Hidden Technical Debt in Generative (GenUI) and Malleable User Interfaces</a></h3>
-            <p class="meta">arXiv, 2026 <span class="tag">Beyond chat</span></p>
-            <p class="why">The skeptical counterweight to Week 2’s optimism: <mark>what breaks when interfaces are generated at runtime</mark> — consistency, testability, accountability, maintenance.</p>
+            <h3><a href="https://arxiv.org/abs/2612.10732" target="_blank" rel="noopener">Generative User Interfaces: A Definition and Design Space</a></h3>
+            <p class="meta">Pott et al. · arXiv, Dec 2026 <span class="tag">Beyond chat</span> <span class="tag new">New</span></p>
+            <p class="why">The field’s attempt to agree on what GenUI means: a systematic review sorting systems by user, task, interaction, and technology. The useful part is the gap it exposes — most systems chase efficiency, serve one person at a time, and <mark>barely change after the first generation</mark>.</p>
             <p class="marginalia">read immediately after № 05</p>
           </div>
           <label class="readbox"><input type="checkbox" data-seq aria-label="Mark reading 8 as read"><span class="rb-label">Read</span></label>
@@ -416,9 +426,10 @@
         <li class="entry">
           <span class="seq" aria-hidden="true"></span>
           <div class="entry-body">
-            <h3><a href="https://arxiv.org/pdf/2512.00742" target="_blank" rel="noopener">On the Regulatory Potential of User Interfaces for AI Agent Governance</a></h3>
-            <p class="meta">arXiv, 2025 <span class="tag">Trust &amp; control</span></p>
-            <p class="why">Treats UI as a governance layer: visible thought and action traces as oversight, and the <mark>granularity tradeoff</mark> — too little detail undermines oversight, too much overwhelms the user.</p>
+            <h3><a href="https://arxiv.org/abs/2608.23642" target="_blank" rel="noopener">AI Agents Push Humans Out of the Loop</a></h3>
+            <p class="meta">Mitchell, Ghosh &amp; Passi · Position paper · arXiv, Aug 2026 <span class="tag">Trust &amp; control</span> <span class="tag new">New</span></p>
+            <p class="why">“Keep a human in the loop” is not a fix if the design defeats the human. The authors argue that today’s agents make oversight harder, and that heavy use <mark>erodes the very skills oversight depends on</mark>. They want overseers’ needs ranked alongside model capability, and propose design features to get there.</p>
+            <p class="marginalia">an argument, not a study — № 10 brings the data</p>
           </div>
           <label class="readbox"><input type="checkbox" data-seq aria-label="Mark reading 9 as read"><span class="rb-label">Read</span></label>
         </li>
@@ -426,9 +437,10 @@
         <li class="entry">
           <span class="seq" aria-hidden="true"></span>
           <div class="entry-body">
-            <h3><a href="https://arxiv.org/pdf/2602.09286" target="_blank" rel="noopener">Human Control Is the Anchor, Not the Answer: Early Divergence of Oversight in Agentic AI Communities</a></h3>
-            <p class="meta">arXiv, 2026 <span class="tag">Trust &amp; control</span></p>
-            <p class="why">Against one-size-fits-all oversight: operational ecosystems need <mark>permission scoping, traceability, reversibility</mark>; social-facing ones need provenance and identity cues.</p>
+            <h3><a href="https://arxiv.org/abs/2612.36092" target="_blank" rel="noopener">Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</a></h3>
+            <p class="meta">Chen, Zhu &amp; Zheng · Working paper · arXiv, Dec 2026 <span class="tag">Trust &amp; control</span> <span class="tag new">New</span></p>
+            <p class="why">Evidence from 88,787 Claude Code tasks. When developers refused a request and typed a reason, about 64% were redirecting the work and only about 5% mentioned danger. So <mark>an approval prompt is also a steering channel</mark>, and automating it away removes a place where people say what they actually want.</p>
+            <p class="marginalia">coding agents only, not yet peer-reviewed — but the design lesson travels</p>
           </div>
           <label class="readbox"><input type="checkbox" data-seq aria-label="Mark reading 10 as read"><span class="rb-label">Read</span></label>
         </li>
@@ -441,7 +453,7 @@
   <section class="week" id="ongoing">
     <div class="wrap">
       <div class="week-head"><span class="week-no">Ongoing</span><h2>Living indexes</h2></div>
-      <p class="week-intro">Two continuously updated collections to revisit monthly — plus a habit: skim the CHI and DIS proceedings each spring.</p>
+      <p class="week-intro">Two continuously updated collections to revisit monthly — plus a habit: skim the CHI and DIS proceedings when they land, and UIST each fall.</p>
       <ol class="readings" style="--seq-start: 10;">
 
         <li class="entry">
@@ -472,7 +484,7 @@
   <section class="shelf" id="shelf">
     <div class="wrap">
       <div class="shelf-head"><h2>After the sequence: the rest of the shelf</h2></div>
-      <p class="shelf-intro">Sixteen further readings, kept in their themes. Pull from here when a project raises the question.</p>
+      <p class="shelf-intro">Twenty-seven further readings, kept in their themes. Pull from here when a project raises the question.</p>
 
       <p class="theme-label">Theory &amp; the paradigm shift</p>
       <ul class="shelf-list">
@@ -490,6 +502,11 @@
           <span class="t">Human-Centered AI</span>
           <span class="m">Shneiderman · 2020 paper / 2022 book</span>
           <span class="d">High automation and high human control are compatible — the foundation of every “oversight of agents” argument.</span>
+        </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://dl.acm.org/doi/10.1145/3772318.3790725" target="_blank" rel="noopener">Emergent, not Immanent: A Baradian Reading of Explainable AI</a></span>
+          <span class="m">CHI 2026 <span class="new-inline">New</span></span>
+          <span class="d">Agential realism put to work on a concrete AI problem: rereads explainability methods and surfaces the assumptions beneath them. The natural next step after № 01.</span>
         </li>
       </ul>
 
@@ -529,6 +546,21 @@
           <span class="m">CHI 2026 workshop</span>
           <span class="d">A snapshot of where the field is heading: agents that both generate UI and operate UI.</span>
         </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://arxiv.org/abs/2608.19551" target="_blank" rel="noopener">Delegating or Doing? Understanding User Behavior in Hybrid Human-Agent Interfaces</a></span>
+          <span class="m">Dizon et al. · HAI 2026 <span class="new-inline">New</span></span>
+          <span class="d">With 73 participants, an agent cut clicks and scrolling but not time on task. Who delegated depended more on the person than on the task or its risk.</span>
+        </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://arxiv.org/abs/2611.32009" target="_blank" rel="noopener">Calm Agent: Reframing Agent Interaction around Intermittent Human Attention</a></span>
+          <span class="m">Jin et al. · arXiv, Nov 2026 <span class="new-inline">New</span></span>
+          <span class="d">Design for people who check in now and then, not people who watch. Three modes — Delegate, Adjust, Check — around one persistent task view.</span>
+        </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://arxiv.org/abs/2612.35811" target="_blank" rel="noopener">Towards Autonomy-Supportive Human-Agent Interaction: A Co-Design Study with HCI and NLP Researchers</a></span>
+          <span class="m">Wang et al. · CHI 2027 (accepted) · arXiv, Dec 2026 <span class="new-inline">New</span></span>
+          <span class="d">A taxonomy of mechanisms that protect user autonomy, tested in 17 co-design sessions. Autonomy here means directing delegated work without drowning in oversight.</span>
+        </li>
       </ul>
 
       <p class="theme-label">Beyond chat</p>
@@ -543,6 +575,21 @@
           <span class="m">designative.info · March 2026</span>
           <span class="d">Mixing conversational, visual, and direct-manipulation modes; visualization as an active reasoning component.</span>
         </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://arxiv.org/pdf/2604.16354" target="_blank" rel="noopener">Hidden Technical Debt in Generative (GenUI) and Malleable User Interfaces</a></span>
+          <span class="m">arXiv · 2026</span>
+          <span class="d">The practical barriers to GenUI adoption: rigid data formats, security protocols built for another era, and users who lack the skills to build their own interfaces. Previously № 08.</span>
+        </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://arxiv.org/abs/2611.01891" target="_blank" rel="noopener">Interface Quilt: Modifying Applications with Computer Use Agents and Generative UI</a></span>
+          <span class="m">Qiu et al. · arXiv, Nov 2026 <span class="new-inline">New</span></span>
+          <span class="d">Agents lay generated “patches” over existing apps, with no source code or API needed. Worth a look for anyone stuck designing around legacy software.</span>
+        </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://arxiv.org/pdf/2604.10925" target="_blank" rel="noopener">From Words to Widgets for Controllable LLM Generation</a></span>
+          <span class="m">Zhang et al. · UIST 2026 <span class="new-inline">New</span></span>
+          <span class="d">Turns preferences buried in a prompt into adjustable controls. Study participants hit their targets more precisely than with prompting alone.</span>
+        </li>
       </ul>
 
       <p class="theme-label">Multi-agent systems</p>
@@ -552,6 +599,11 @@
           <span class="m">arXiv · 2025</span>
           <span class="d">A framework, SDK, and component library for agent-to-agent ecosystems with humans in the loop.</span>
         </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://dl.acm.org/doi/10.1145/3715336.3735823" target="_blank" rel="noopener">Designing with Multi-Agent Generative AI: Insights from Industry Early Adopters</a></span>
+          <span class="m">DIS 2025 · Microsoft</span>
+          <span class="d">The hard problem isn’t any one agent’s performance but the coordination and comprehensibility of the whole system. Previously № 06.</span>
+        </li>
       </ul>
 
       <p class="theme-label">Trust &amp; oversight</p>
@@ -560,6 +612,16 @@
           <span class="t"><a href="https://www.nngroup.com/articles/" target="_blank" rel="noopener">NN/g — State of UX &amp; AI trust research</a></span>
           <span class="m">Nielsen Norman Group · 2025–26</span>
           <span class="d">AI adoption is rising while trust is falling — trust as the central design problem. See also their work on “context architecture.”</span>
+        </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://arxiv.org/pdf/2512.00742" target="_blank" rel="noopener">On the Regulatory Potential of User Interfaces for AI Agent Governance</a></span>
+          <span class="m">arXiv · 2025</span>
+          <span class="d">UI as a governance layer, and the granularity tradeoff: too little detail undermines oversight, too much overwhelms. Previously № 09.</span>
+        </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://arxiv.org/pdf/2602.09286" target="_blank" rel="noopener">Human Control Is the Anchor, Not the Answer: Early Divergence of Oversight in Agentic AI Communities</a></span>
+          <span class="m">arXiv · 2026</span>
+          <span class="d">Operational ecosystems need permission scoping, traceability, and reversibility; social-facing ones need provenance and identity cues. Previously № 10.</span>
         </li>
       </ul>
 
@@ -580,6 +642,11 @@
           <span class="m">UC Berkeley CLTC</span>
           <span class="d">Research project producing design recommendations on control loss and transparency in autonomous agents.</span>
         </li>
+        <li class="shelf-item">
+          <span class="t"><a href="https://www.nngroup.com/articles/ux-vs-experience-design/" target="_blank" rel="noopener">Experience Design: Dropping the “User” from “User Experience”</a></span>
+          <span class="m">Raluca Budiu · Nielsen Norman Group · October 2026 <span class="new-inline">New</span></span>
+          <span class="d">Argues the field has outgrown its name now that agents use products on people’s behalf. The work covers people, agents, and the handoffs between them.</span>
+        </li>
       </ul>
     </div>
   </section>
@@ -589,8 +656,8 @@
 <footer>
   <div class="wrap">
     <h2>Concepts to track across everything</h2>
-    <p class="concepts"><mark>Appropriate reliance</mark> and trust calibration · progressive autonomy and <mark>autonomy dials</mark> · intent previews and plan editing · transparency granularity · <mark>reversibility and audit trails</mark> · the shift from designing screens to designing <em>policies for agent behavior</em>.</p>
-    <p class="colophon">The Agentic HCI Reader · compiled July 2026 · set in Fraunces, Newsreader &amp; IBM Plex Mono<br>Sequence: Week 1 orientation → Week 2 research core → Week 3 depth → ongoing indexes → themed shelf.</p>
+    <p class="concepts"><mark>Appropriate reliance</mark> and trust calibration · progressive autonomy and <mark>autonomy dials</mark> · intent previews and plan editing · transparency granularity · <mark>reversibility and audit trails</mark> · <mark>approval fatigue</mark> and overseer skill loss · delegation as revisable authority · the shift from designing screens to designing <em>policies for agent behavior</em>.</p>
+    <p class="colophon">The Agentic HCI Reader · compiled July 2026, updated December 2026 · set in Fraunces, Newsreader &amp; IBM Plex Mono<br>Sequence: Week 1 orientation → Week 2 research core → Week 3 depth → ongoing indexes → themed shelf.</p>
   </div>
 </footer>
 
